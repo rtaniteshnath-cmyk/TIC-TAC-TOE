@@ -27,6 +27,7 @@ tic-tac-toe/
 └── README.md
 ```
 📸 Screenshot
+
 tic_tac_toe.png
 
 📖 What I Learned
